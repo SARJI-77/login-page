@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <h2>REGISTRATION</h2>
+
+    <form id="registerForm">
+      <input type="text" id="name" placeholder="Full Name">
+      <small class="error"></small>
+
+      <input type="email" id="email" placeholder="Email">
+      <small class="error"></small>
+
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Password">
+        <span class="toggle" onclick="togglePassword('password')"></span>
+      </div>
+      <small class="error"></small>
+
+      <div class="password-box">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <span class="toggle" onclick="togglePassword('confirmPassword')"></span>
+      </div>
+      <small class="error"></small>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p>Already have an account? <a href="index.html">Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

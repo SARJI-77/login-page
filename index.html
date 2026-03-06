@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Email">
+      <small class="error"></small>
+
+      <div class="password-box">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <span class="toggle" onclick="togglePassword('loginPassword')">👁</span>
+      </div>
+      <small class="error"></small>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p>Don’t have an account? <a href="registration.html">Register</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
